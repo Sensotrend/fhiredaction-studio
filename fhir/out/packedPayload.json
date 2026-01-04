@@ -1,19 +1,17 @@
 {
   "resourceType": "Observation",
   "status": "final",
-  "code": {
-    "text": "Blood pressure note"
-  },
   "category": [
     {
-      "...": "2CNxncrUKze6BMrVifkm5BihqPHvjJDsKdYCgs8z2Lo"
+      "...": "BEZAbhRYHg4wJ-sUzqZTCVRtsUMub1U87cZ_Vxf1-pQ"
     },
     {
-      "...": "HcAQIXTff82OYesyzABDVS13o3qBowJpUJi0Auj-Peo"
+      "...": "5ypUQVXWd5K1Un4eATVl8Cm76ah2NabuWJ500fT0Ipc"
     }
   ],
   "_sd": [
-    "jDuVbkxsIWniRHuHcRsR0xWL4qVrxUDuwX3eJpJElTg"
+    "eJzEzzDX1vNIOWT2L-3B_HqpJ67Zmq1Yr9_l4zMPwCE",
+    "10rmnASZJwDGWEkiOb0rPN7htC6IiZuk6oKnpSK8d7w"
   ],
   "_sd_alg": "sha-256"
 }

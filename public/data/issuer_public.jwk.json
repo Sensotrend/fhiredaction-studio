@@ -1,6 +1,6 @@
 {
-  "crv": "P-256",
   "kty": "EC",
-  "x": "aLMyE8KTYZ3A-DswxwFb2k4zNcXOYheY_x3qqnFjUCY",
-  "y": "OGCYdEkLWdmmXHXM0QENqbZe-g_7iWOUr1GJnKZCni0"
+  "x": "mkemM6VZa13J7CoIOpIYj30hxFaqhR5PYu4Jp9YmIxM",
+  "y": "KsXbbhnFgyjugBqXXShIyErrCniVlQBn5tkpRqAApAM",
+  "crv": "P-256"
 }

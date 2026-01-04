@@ -61,12 +61,21 @@
                 overflow-y: visible !important;
             }
         }
+
+        @media (min-width: 901px) {
+            pre {
+                max-height: 20vh;
+                overflow-y: scroll;
+            }
+        }
+
+
     </style>
 </head>
 
 <body>
     <div id="root"></div>
-    <script type="module" src="demonstration.tsx"></script>
+    <script type="module" src="demonstration.js"></script>
 </body>
 
 </html>

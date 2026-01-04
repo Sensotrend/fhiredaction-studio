@@ -3,9 +3,10 @@ import * as jose from 'jose';
 import { writeFileSync, mkdirSync } from 'fs';
 import { join } from 'path';
 import { packFhirSdJwt } from '../src/autoSdJwt';
+import bundle from "../data/bundle.json" with { type: "json" };
 
 // --- FHIR Fixtures ---
-
+/*
 const patient = {
     resourceType: "Patient",
     id: "p1",
@@ -129,6 +130,9 @@ const bundle = {
         }
     ]
 };
+*/
+
+
 
 // --- Generation ---
 
